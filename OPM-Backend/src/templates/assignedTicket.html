@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .wrapper{
+            margin: 0;
+            padding: 0;
+            padding: 50px;
+            background-color: #f3f5f6;
+        }
+        .container {
+            margin: 0 auto;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            border-radius: 8px;
+            max-width: 800px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            background-color: #F1F1F1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .header img {
+            max-width: 120px;
+            margin-top: 10px;
+        }
+        .header h2 {
+            color: #007bff;
+
+        }
+        .content {
+            text-align: left;
+            padding: 40px;
+        }
+        .content h2 {
+            color: #333;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .content p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+        .ticket-details {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f7f7f7;
+            border-left: 5px solid #007bff;
+            margin-bottom: 20px;
+        }
+        .ticket-details li {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        .text-bold {
+            font-weight: bold;
+            color: #007bff;
+        }
+        .footer {
+            padding: 20px;
+            text-align: center;
+            background-color: #f1f1f1;
+            border-bottom-left-radius: 8px;
+            border-bottom-right-radius: 8px;
+            font-size: 12px;
+            color: #888;
+        }
+        .footer a {
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body style="padding: 0;margin: 0;">
+    <div class="wrapper">
+        <div class="container">
+            <div class="header">
+                <img src="https://i.ibb.co/ftdMyFG/logoBlue.png" alt="OPM logo" style="width: 130px;">
+                <h2>Ticket Assigned</h2>
+            </div>
+            <div class="content">
+                <h2>Hello, {{name}}!</h2>
+                <p>A new ticket has been assigned to you. Please review the details below:</p>
+                <div class="ticket-details">
+                    <ul>
+                        <li><span class="text-bold">Number :</span> {{ticketNumber}}</li>
+                        <li><span class="text-bold">Title :</span> {{ticketTitle}}</li>
+                        <li><span class="text-bold">Description :</span> {{ticketDescription}}</li>
+                        <li><span class="text-bold">Priority :</span> {{ticketPriority}}</li>
+                        <li><span class="text-bold">User :</span> {{ticketUser}}</li>
+                    </ul>
+                </div>
+                <p>We trust that you'll take prompt action on this ticket. If you have any questions, feel free to reach out to your supervisor.</p>
+            </div>
+            <div class="footer">
+                <p>&copy; {{year}} OPM - Prologic | <a href="mailto:support@opm.com">Contact Support</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
